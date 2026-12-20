@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+
+<head> 
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tayyab Ansari — Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- ══ NAVBAR ══ -->
+    <header>
+        <nav>
+            <a href="#hero" class="nav-logo">&lt;<span>TAYYAB</span>/&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-btn">☰</button>
+        </nav>
+        <div id="mobile-menu">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- ══ HERO ══ -->
+    <section id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Available for Opportunities</div>
+            <h1 class="hero-name">Hi, I'm <span class="accent">Tayyab Ansari</span></h1>
+            <div class="typewriter-wrap">
+                <span id="typewriter"></span><span class="cursor-blink">|</span>
+            </div>
+            <div class="project-tags" style="display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-bottom:1.5rem;">
+                <span class="project-tag">PHP</span>
+                <span class="project-tag">Laravel</span>
+                <span class="project-tag">React Native</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">MySQL</span>
+            </div>
+            <p class="hero-desc">I build scalable web applications, REST APIs and cross-platform Android &amp; iOS mobile apps using modern full-stack technologies.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="javascript:void(0);" class="btn-ghost" id="resume-download1">Download Resume</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ══ ABOUT ══ -->
+    <section id="about">
+        <p class="section-label reveal">// about me</p>
+        <h2 class="section-title reveal delay-1">Get To Know Me</h2>
+        <div class="about-grid">
+            <div class="about-text reveal-left">
+                <p>I am a <strong>B.Tech Computer Science graduate</strong> and <strong>Software Developer</strong> with hands-on experience building web applications and RESTful APIs using <strong>Laravel, CodeIgniter and MySQL</strong>.</p>
+                <p>I currently work on <strong>PHP, OJS (Open Journal Systems), React Native and Next.js</strong> projects. I build <strong>cross-platform mobile apps for both Android and iOS with React Native</strong>, and responsive websites with <strong>React and Next.js</strong>. I am also familiar with <strong>Node.js and MongoDB</strong> for full-stack development.</p>
+                <p>I have integrated services such as <strong>Razorpay payments, Firebase Cloud Messaging (FCM) push notifications and MSG91 SMS/OTP</strong>, and have worked across domains like <strong>eCommerce, eLearning, CRM, ERP and publishing workflows</strong>.</p>
+                <p>I focus on writing clean, scalable and secure code and delivering reliable, high-performance solutions.</p>
+                <p>Currently, I am working as a <strong>PHP Developer at Green Publication Services Pvt. Ltd.</strong>, building publishing workflow applications with PHP and OJS, mobile features with React Native and user interfaces with Next.js.</p>
+                <p>I am always eager to learn new technologies and continuously improve my development skills.</p>
+                <div class="stat-row">
+                    <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp.</span></div>
+                    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div>
+                    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
+                </div>
+            </div>
+            <div class="about-cards reveal-right">
+                <div class="about-card delay-1">
+                    <div class="card-icon" style="background:rgba(59,130,246,.1);color:#3b82f6">&lt;/&gt;</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Clean Code</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Writing readable, maintainable, and well-structured code.</p>
+                    </div>
+                </div>
+                <div class="about-card delay-2">
+                    <div class="card-icon" style="background:rgba(0,255,136,.1);color:#00ff88">📱</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Mobile App Development</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Cross-platform Android &amp; iOS apps built with React Native.</p>
+                    </div>
+                </div>
+                <div class="about-card delay-3">
+                    <div class="card-icon" style="background:rgba(251,146,60,.1);color:#fb923c">💡</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Problem Solver</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Breaking down complex problems into elegant solutions.</p>
+                    </div>
+                </div>
+                <div class="about-card delay-4">
+                    <div class="card-icon" style="background:rgba(99,102,241,.1);color:#6366f1">🔗</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">API Integrations</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Experienced in REST APIs, Razorpay, Firebase FCM and MSG91 SMS/OTP.</p>
+                    </div>
+                </div>
+                <div class="about-card delay-5">
+                    <div class="card-icon" style="background:rgba(16,185,129,.1);color:#10b981">🧠</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Full Stack Developer</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Capable of handling frontend, backend, mobile and database work.</p>
+                    </div>
+                </div>
+                <div class="about-card delay-6" id="resume-download" style="cursor:none">
+                    <div class="card-icon" style="background:rgba(6,182,212,.1);color:#06b6d4">📥</div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Download Resume</h3>
+                        <p style="font-size:.85rem;color:var(--muted)">Click to instantly download my latest resume.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ SKILLS ══ -->
+    <section id="skills">
+        <p class="section-label reveal">// technical skills</p>
+        <h2 class="section-title reveal delay-1">My Technical Expertise</h2>
+        <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- ══ PROJECTS ══ -->
+    <section id="projects">
+        <p class="section-label reveal">// my work</p>
+        <h2 class="section-title reveal delay-1">Featured Projects</h2>
+        <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- ══ EXPERIENCE ══ -->
+    <section id="experience">
+        <p class="section-label reveal">// experience</p>
+        <h2 class="section-title reveal delay-1">Work Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item reveal delay-1">
+                <div class="tl-header">
+                    <span class="tl-title">PHP Developer | Green Publication Services Pvt. Ltd.</span>
+                    <span class="tl-date">July 2026 — Present</span>
+                </div>
+                <ul class="tl-list">
+                    <li>Develop and maintain web applications for publishing workflows using PHP and Open Journal Systems (OJS).</li>
+                    <li>Build cross-platform mobile application features for Android and iOS using React Native.</li>
+                    <li>Create responsive, high-performance user interfaces using Next.js.</li>
+                    <li>Integrate REST APIs and optimize backend workflows for speed and reliability.</li>
+                    <li>Collaborate with team members to deliver secure, high-quality solutions.</li>
+                </ul>
+            </div>
+            <div class="timeline-item reveal delay-2">
+                <div class="tl-header">
+                    <span class="tl-title">Software Developer | TTSIT</span>
+                    <span class="tl-date">July 2025 — June 2026</span>
+                </div>
+                <ul class="tl-list">
+                    <li>Developed RESTful APIs using Laravel and MySQL for web applications.</li>
+                    <li>Integrated third-party APIs and optimized backend workflows.</li>
+                    <li>Worked on CodeIgniter 3, CodeIgniter 4 and Laravel projects based on client requirements.</li>
+                    <li>Built web applications using HTML, CSS, JavaScript, jQuery, AJAX and PHP.</li>
+                    <li>Collaborated with team members to deliver secure and high-performance solutions.</li>
+                </ul>
+            </div>
+            <div class="timeline-item reveal delay-3">
+                <div class="tl-header">
+                    <span class="tl-title">Software Developer | Questwalk Technologies Pvt. Ltd.</span>
+                    <span class="tl-date">Nov 2024 — April 2025</span>
+                </div>
+                <ul class="tl-list">
+                    <li>Developed custom CodeIgniter applications to meet client requirements.</li>
+                    <li>Built and maintained scalable applications with RESTful APIs.</li>
+                    <li>Developed web applications using HTML, CSS, JavaScript and jQuery.</li>
+                    <li>Implemented MySQL databases for a variety of applications.</li>
+                </ul>
+            </div>
+            <div class="timeline-item reveal delay-4">
+                <div class="tl-header">
+                    <span class="tl-title">Software Developer | Ahmad Web Solutions</span>
+                    <span class="tl-date">March 2023 — May 2024</span>
+                </div>
+                <ul class="tl-list">
+                    <li>Developed web applications using HTML, CSS, JavaScript, jQuery and PHP.</li>
+                    <li>Designed user interfaces using WordPress.</li>
+                    <li>Implemented MySQL databases for a variety of applications.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CONTACT ══ -->
+    <section id="contact">
+        <p class="section-label reveal">// get in touch</p>
+        <h2 class="section-title reveal delay-1">Let's Work Together</h2>
+        <div class="contact-wrapper reveal delay-2">
+            <div class="contact-info">
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out to me anytime!</p>
+                <div class="about-card delay-1 margin-bottom-1" onclick="window.location.href='mailto:ansaritayyab900kmj@gmail.com'">
+                    <div class="card-icon" style="background:rgba(59,130,246,.1);color:#3b82f6">
+                        <i class="fa-solid fa-envelope" style="color: #3b82f6;"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Email</h3>
+                        <p style="font-size:.85rem;margin:0;color:var(--muted)">ansaritayyab900kmj@gmail.com</p>
+                    </div>
+                </div>
+                <div class="about-card delay-2 margin-bottom-1" onclick="window.open('https://wa.me/919889519303','_blank')">
+                    <div class="card-icon" style="background:rgba(37,211,102,.1);color:#25d366">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">WhatsApp</h3>
+                        <p style="font-size:.85rem;margin:0;color:var(--muted)">Chat with me on WhatsApp</p>
+                    </div>
+                </div>
+                <div class="about-card delay-3 margin-bottom-1" onclick="window.open('https://www.google.com/maps?q=Kaimganj,Farrukhabad,Uttar+Pradesh,India','_blank')">
+                    <div class="card-icon" style="background:rgba(251,146,60,.1);color:#fb923c">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-weight:600;margin-bottom:.25rem">Address</h3>
+                        <p style="font-size:.85rem;margin:0;color:var(--muted)">Kaimganj, Farrukhabad, Uttar Pradesh, India</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <input type="text"  name="user_name"  placeholder="Your Name"    required />
+                    <input type="email" name="user_email" placeholder="Your Email"   required />
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" id="submitBtn">
+                        <span id="btnText"><i class="fa-regular fa-paper-plane"></i> Send Message</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">&lt;<span>TAYYAB</span>/&gt;</a>
+                <p>PHP &amp; Full Stack Developer specializing in Laravel, React Native, React &amp; Next.js. I build fast, scalable web apps and cross-platform Android &amp; iOS mobile apps.</p>
+                <div class="footer-socials">
+                    <a href="mailto:ansaritayyab900kmj@gmail.com" class="social-pill">Email</a>
+                    <a href="https://wa.me/919889519303" target="_blank" class="social-pill">WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Tech Stack</h4>
+                <ul>
+                    <li><a href="#skills">PHP &amp; Laravel</a></li>
+                    <li><a href="#skills">React Native (Android &amp; iOS)</a></li>
+                    <li><a href="#skills">React.js &amp; Next.js</a></li>
+                    <li><a href="#skills">Node.js &amp; CodeIgniter</a></li>
+                    <li><a href="#skills">MySQL &amp; MongoDB</a></li>
+                    <li><a href="#skills">API Integrations</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <p>© 2026 <span>Tayyab Ansari</span>. Built with code &amp; creativity.</p>
+            <div class="footer-badge">
+                <span class="status-dot"></span>
+                <span>Available for opportunities</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ── Canvas Particle System ── */
+        const canvas = document.getElementById("bg-canvas");
+        const ctx    = canvas.getContext("2d");
+        let W, H, particles = [];
+
+        function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+        resize();
+        window.addEventListener("resize", resize);
+
+        class Particle {
+            constructor() { this.reset(); }
+            reset() {
+                this.x = Math.random()*W; this.y = Math.random()*H;
+                this.size   = Math.random()*1.5+.3;
+                this.speedX = (Math.random()-.5)*.3;
+                this.speedY = (Math.random()-.5)*.3;
+                this.opacity = Math.random()*.5+.1;
+                this.color  = Math.random()>.7 ? "#00e5ff" : "#7c3aed";
+            }
+            update() {
+                this.x += this.speedX; this.y += this.speedY;
+                if (this.x<0||this.x>W||this.y<0||this.y>H) this.reset();
+            }
+            draw() {
+                ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2);
+                ctx.fillStyle = this.color; ctx.globalAlpha = this.opacity;
+                ctx.fill(); ctx.globalAlpha = 1;
+            }
+        }
+        for (let i=0;i<120;i++) particles.push(new Particle());
+
+        function connectParticles() {
+            for (let i=0;i<particles.length;i++) {
+                for (let j=i+1;j<particles.length;j++) {
+                    const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y;
+                    const dist=Math.sqrt(dx*dx+dy*dy);
+                    if (dist<100) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x,particles[i].y);
+                        ctx.lineTo(particles[j].x,particles[j].y);
+                        ctx.strokeStyle="#00e5ff"; ctx.globalAlpha=(1-dist/100)*.06;
+                        ctx.lineWidth=.5; ctx.stroke(); ctx.globalAlpha=1;
+                    }
+                }
+            }
+        }
+        function animate() {
+            ctx.clearRect(0,0,W,H);
+            particles.forEach(p=>{p.update();p.draw();});
+            connectParticles(); requestAnimationFrame(animate);
+        }
+        animate();
+
+        /* ── Custom Cursor ── */
+        const cursor=document.getElementById("cursor"), ring=document.getElementById("cursor-ring");
+        let mx=0,my=0,rx=0,ry=0;
+        document.addEventListener("mousemove",e=>{ mx=e.clientX; my=e.clientY; cursor.style.left=mx+"px"; cursor.style.top=my+"px"; });
+        function animateRing() { rx+=(mx-rx)*.12; ry+=(my-ry)*.12; ring.style.left=rx+"px"; ring.style.top=ry+"px"; requestAnimationFrame(animateRing); }
+        animateRing();
+
+        /* ── Typewriter ── */
+        const texts=["Full Stack Developer","Laravel Developer","React Native App Developer (Android & iOS)","Next.js & React Developer"];
+        let ti=0,ci=0,deleting=false;
+        const tw=document.getElementById("typewriter");
+        function type() {
+            const cur=texts[ti];
+            if (!deleting) { tw.textContent=cur.slice(0,++ci); if(ci===cur.length){deleting=true;setTimeout(type,1800);return;} }
+            else { tw.textContent=cur.slice(0,--ci); if(ci===0){deleting=false;ti=(ti+1)%texts.length;} }
+            setTimeout(type,deleting?60:90);
+        }
+        type();
+
+        /* ── Skills Data ── */
+        const skillsData=[
+            {title:"Frontend",    icon:"🎨",cls:"frontend", skills:["HTML5","CSS3","JavaScript","React.js","Next.js","Bootstrap","jQuery","AJAX"]},
+            {title:"Mobile App Development",icon:"📱",cls:"industry",skills:["React Native","Android","iOS","Cross-Platform Apps","Firebase Integration","Push Notifications (FCM)"]},
+            {title:"Backend",     icon:"⚙️",cls:"backend",  skills:["PHP","Laravel","CodeIgniter 3","CodeIgniter 4","Node.js","RESTful APIs","OJS (Open Journal Systems)"]},
+            {title:"Database",    icon:"🗄️",cls:"database", skills:["MySQL","MongoDB"]},
+            {title:"Integrations",icon:"⚡",cls:"api",      skills:["Razorpay Payment Gateway","Firebase Cloud Messaging","MSG91 SMS & OTP","Third-Party APIs"]},
+            {title:"Tools & Concepts",icon:"🧰",cls:"tools",skills:["Git","GitHub","WordPress","Ubuntu","Windows","MVC Architecture","Role-Based Authentication","Query Optimization","ERP & CRM Development","Admin Panels & Dashboards"]}
+        ];
+        const skillsGrid=document.getElementById("skills-grid");
+        skillsData.forEach((cat,i)=>{
+            const card=document.createElement("div");
+            card.className=`skill-card ${cat.cls} reveal delay-${i+1}`;
+            card.innerHTML=`<div class="skill-card-icon">${cat.icon}</div><h3>${cat.title}</h3><div class="tags">${cat.skills.map(s=>`<span class="tag">${s}</span>`).join("")}</div>`;
+            skillsGrid.appendChild(card);
+        });
+
+        /* ── Projects Data ── */
+        const projects=[
+            {number:"01",title:"Zylo Life — E-Commerce Mobile App",desc:"A cross-platform e-commerce mobile application for Android and iOS, built with React Native, for selling clothes, shoes and fragrances. Includes product browsing by category, product detail screens, cart and order flow, with a clean, responsive mobile interface and backend API integration for products and orders.",tags:["React Native","Android","iOS","REST APIs","E-Commerce"],link:"",role:"Mobile App Developer"},
+            {number:"02",title:"GPubPress — Company Website",desc:"A responsive company website built with React with a clean, professional layout. Structured with reusable components for fast loading, easy maintenance and consistent design across pages.",tags:["React","JavaScript","HTML","CSS","Responsive Design"],link:"https://gpubpress.com",role:"Frontend Developer"},
+            {number:"03",title:"Spartech — E-Commerce Platform",desc:"A dynamic e-commerce application with admin, trader and customer modules for product, order and offer management. Integrated APIs to connect modules and streamline order handling.",tags:["Laravel","MySQL","HTML","CSS","JavaScript","API Integration"],link:"https://spartech.technotipsolutions.com/admin/",role:"Full Stack Developer"},
+            {number:"04",title:"Ed School — School Management System (ERP)",desc:"A school management ERP with modules for student records, fee structure, exam management, transport and inventory. Features dynamic reports with DataTables and export to PDF and Excel, role-based authentication and optimized database queries.",tags:["Laravel","PHP","MySQL","DataTables","Role-Based Auth"],link:"",role:"Full Stack Developer"},
+            {number:"05",title:"Klaxxon — Business Risk Analysis",desc:"A web application that helps businesses analyze risks and understand how much each risk can impact the business.",tags:["CodeIgniter 4","MySQL","PHP"],link:"https://klaxxon.hdaa.com.au/",role:"Backend Developer"},
+            {number:"06",title:"Champions Portal",desc:"An online learning and assessment platform that helps users learn faster using gamification, friendly competition and rewards. Champions enables anyone to learn or revise information on any topic.",tags:["PHP","MySQL","Web Application","Gamification"],link:"https://championsportal.net/",role:"Developer"},
+            {number:"07",title:"Jamia Cooperative Bank",desc:"A dynamic bank website where admins can update the data shown to customers, and customers can fill in related forms online.",tags:["PHP","MySQL","Admin Panel","Online Forms"],link:"https://jamiacoopbank.com/",role:"Full Stack Developer"},
+            {number:"08",title:"CRM, ERP & Custom Dashboards",desc:"CRM and ERP solutions, full-stack websites (frontend and backend), and custom dashboards and admin panels built to client requirements.",tags:["Laravel","CodeIgniter","MySQL","Admin Panels","Dashboards"],link:"",role:"Full Stack Developer"}
+        ];
+        const projGrid=document.getElementById("projects-grid");
+        projects.forEach((p,i)=>{
+            const card=document.createElement("div");
+            card.className=`project-card reveal delay-${(i%6)+1}`;
+            const linkHtml = p.link ? `<div class="project-links"><a href="${p.link}" target="_blank" class="project-btn solid"><i class="fa-solid fa-up-right-from-square"></i> View Live Project</a></div>` : "";
+            card.innerHTML=`
+                <div class="project-number">${p.number}</div>
+                <div class="project-title">${p.title}</div>
+                <p class="project-desc">${p.desc}</p>
+                <span class="project-role">Role: ${p.role}</span>
+                <div class="project-tags">${p.tags.map(t=>`<span class="project-tag">${t}</span>`).join("")}</div>
+                ${linkHtml}`;
+            projGrid.appendChild(card);
+        });
+
+        /* ── Scroll Reveal ── */
+        const revealEls=document.querySelectorAll(".reveal,.reveal-left,.reveal-right");
+        const observer=new IntersectionObserver(entries=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add("visible"); }); },{threshold:.12});
+        revealEls.forEach(el=>observer.observe(el));
+
+        /* ── Mobile Menu ── */
+        const menuBtn=document.getElementById("menu-btn"), mobileMenu=document.getElementById("mobile-menu");
+        menuBtn.addEventListener("click",()=>{ mobileMenu.classList.toggle("open"); menuBtn.textContent=mobileMenu.classList.contains("open")?"✕":"☰"; });
+        mobileMenu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{ mobileMenu.classList.remove("open"); menuBtn.textContent="☰"; }));
+
+        /* ── Active nav on scroll ── */
+        const sections=document.querySelectorAll("section[id]");
+        window.addEventListener("scroll",()=>{
+            const scrollY=window.scrollY+100;
+            sections.forEach(sec=>{
+                const link=document.querySelector(`.nav-links a[href="#${sec.id}"]`);
+                if (link) link.style.color=(scrollY>=sec.offsetTop&&scrollY<sec.offsetTop+sec.offsetHeight)?"var(--cyan)":"";
+            });
+        });
+
+        /* ── Resume Download ── */
+        function downloadResume() {
+            const link=document.createElement("a");
+            link.href="./tayyab-ansari-resume.pdf";
+            link.download="tayyab-ansari-resume.pdf";
+            link.click();
+        }
+        document.getElementById("resume-download").addEventListener("click", downloadResume);
+        document.getElementById("resume-download1").addEventListener("click", downloadResume);
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        /* TODO: replace with YOUR OWN EmailJS credentials (emailjs.com) */
+        const EMAILJS_PUBLIC_KEY  = "YOUR_PUBLIC_KEY";
+        const EMAILJS_SERVICE_ID  = "YOUR_SERVICE_ID";
+        const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+
+        (function(){ emailjs.init(EMAILJS_PUBLIC_KEY); })();
+
+        const form=document.getElementById("contactForm");
+        const btn=document.getElementById("submitBtn");
+        const btnText=document.getElementById("btnText");
+
+        form.addEventListener("submit",function(e){
+            e.preventDefault();
+            btn.disabled=true;
+            btnText.innerHTML='<span class="loader"></span> Sending...';
+            emailjs.sendForm(EMAILJS_SERVICE_ID,EMAILJS_TEMPLATE_ID,this)
+            .then(function(){
+                Swal.fire({icon:'success',title:'Message Sent!',text:'I will get back to you soon 😊'});
+                form.reset();
+                btn.disabled=false;
+                btnText.innerHTML='<i class="fa-regular fa-paper-plane"></i> Send Message';
+            },function(error){
+                Swal.fire({icon:'error',title:'Oops...',text:'Something went wrong!'});
+                console.log(error);
+                btn.disabled=false;
+                btnText.innerHTML='<i class="fa-regular fa-paper-plane"></i> Send Message';
+            });
+        });
+    </script>
+</body>
+</html>
